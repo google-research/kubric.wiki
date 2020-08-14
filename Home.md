@@ -7,8 +7,4 @@ bpip install -r requirements.txt
 ```
 
 If you have problems with the pybullet, see https://github.com/bulletphysics/bullet3/issues/2989
-Also note you need system level packages to be installed:
-
-```
-brew install libopenexr-dev
-```
+And if you have problems with OpenEXR, see https://github.com/google-research/kubric/issues/19
